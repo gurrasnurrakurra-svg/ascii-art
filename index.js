@@ -92,7 +92,7 @@ async function meny() {
       console.log(enklare);
     }
 
-    const igen = await fråga(rl, chalk.gray("\nTryck Enter för ny text, eller skriv något..."));
+    await fråga(rl, chalk.gray("\nTryck Enter för ny text..."));
   }
 
   rl.close();
